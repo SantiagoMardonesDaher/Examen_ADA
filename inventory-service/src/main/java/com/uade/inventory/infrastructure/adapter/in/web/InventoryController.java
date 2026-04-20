@@ -33,4 +33,9 @@ public class InventoryController {
     public ResponseEntity<Product> createProduct(@RequestBody Product product) {
         return ResponseEntity.ok(productUseCase.createProduct(product));
     }
+
+    @GetMapping("/version")
+    public ResponseEntity<String> getVersion() {
+        return ResponseEntity.ok("v1.0.0");
+    }
 }
